@@ -1,0 +1,47 @@
+{
+  "headers": [
+    {
+      "source": "/api/news",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "s-maxage=1800, stale-while-revalidate=1800"
+        }
+      ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/sport",
+      "destination": "/sport/index.html"
+    },
+    {
+      "source": "/wirtschaft",
+      "destination": "/wirtschaft/index.html"
+    },
+    {
+      "source": "/technologie",
+      "destination": "/technologie/index.html"
+    },
+    {
+      "source": "/mode",
+      "destination": "/mode/index.html"
+    },
+    {
+      "source": "/allgemein",
+      "destination": "/allgemein/index.html"
+    },
+    {
+      "source": "/impressum",
+      "destination": "/impressum/index.html"
+    },
+    {
+      "source": "/datenschutz",
+      "destination": "/datenschutz/index.html"
+    },
+    {
+      "source": "/quellen",
+      "destination": "/quellen/index.html"
+    }
+  ]
+}
